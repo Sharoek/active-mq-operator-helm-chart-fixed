@@ -9,6 +9,6 @@ entries:
     name: arkmq-org-broker-operator
     type: application
     urls:
-    - https://sharoek.github.io/helm-charts-public/arkmq-org-broker-operator-2.1.0.tgz
+    - https://sharoek.github.io/active-mq-operator-helm-chart-fixed//arkmq-org-broker-operator-2.1.0.tgz
     version: 2.1.0
 generated: "2025-11-03T19:05:41.170711+01:00"
